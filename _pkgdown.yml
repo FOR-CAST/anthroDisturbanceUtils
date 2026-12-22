@@ -16,6 +16,10 @@ reference:
       - flattenTerra
       - harmonizeList
       - replaceLayers
+  - title: Layers
+    desc: Work with one layer of a disturbance list.
+    contents:
+      - repairGeometries
   - title: Maps
     contents:
       - disturbancePresenceRaster
