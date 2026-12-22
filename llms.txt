@@ -124,6 +124,14 @@ class.
 - [`replaceLayers()`](https://for-cast.github.io/anthroDisturbanceUtils/reference/replaceLayers.md)
   : Replace layers in a disturbance list
 
+## Layers
+
+Work with one layer of a disturbance list.
+
+- [`repairGeometries()`](https://for-cast.github.io/anthroDisturbanceUtils/reference/repairGeometries.md)
+  : Repair the invalid geometries of a vector layer, one feature at a
+  time
+
 ## Maps
 
 - [`disturbancePresenceRaster()`](https://for-cast.github.io/anthroDisturbanceUtils/reference/disturbancePresenceRaster.md)

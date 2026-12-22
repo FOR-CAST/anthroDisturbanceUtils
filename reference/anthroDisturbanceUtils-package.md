@@ -4,8 +4,8 @@ Helpers shared by the anthropogenic disturbance 'SpaDES' modules
 ('anthroDisturbance_DataPrep', 'anthroDisturbance_Generator' and
 'potentialResources'): writing a list of disturbance layers to disk as
 an indexed archive, and reading it back as 'terra' vector layers;
-combining, cleaning and replacing the layers of such a list; and mapping
-where any disturbance is present.
+combining, cleaning, repairing and replacing the layers of such a list;
+and mapping where any disturbance is present.
 
 ## Modules
 

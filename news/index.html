@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">anthroDisturbanceUtils</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.1.9000</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.1.9001</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -45,6 +45,8 @@
 <code><a href="../reference/extractNonPotentialLayers.html">extractNonPotentialLayers()</a></code> lists the sectors and classes of a disturbance list that are not potential layers (from anthroDisturbance_Generator). When there are none, it returns an empty table that still has its two columns.</li>
 <li>
 <code><a href="../reference/harmonizeList.html">harmonizeList()</a></code> combines the layers of a sector that share a class name (from anthroDisturbance_DataPrep). Unlike the module’s copy, it does not return a sector’s other layers twice when only excluded classes repeat, and with <code>whatNotToCombine = NULL</code> it combines every repeated class instead of none.</li>
+<li>
+<code><a href="../reference/repairGeometries.html">repairGeometries()</a></code> repairs the invalid features of a vector layer one at a time, for the DataPrep and Generator modules. <code><a href="https://rspatial.github.io/terra/reference/is.valid.html" class="external-link">terra::makeValid()</a></code> on a whole layer drops a line whose vertices coincide (it becomes a point) but keeps its row of attributes, so the layer has fewer geometries than rows; <code><a href="../reference/repairGeometries.html">repairGeometries()</a></code> keeps such a feature as given. Its message gives the layer’s total area (or length) before and after the repair, and it warns when the repair changes a feature’s area or length by more than 1%.</li>
 <li>
 <code><a href="../reference/replaceLayers.html">replaceLayers()</a></code> replaces layers in a disturbance list, by sector and class. It generalizes <code>replaceList()</code> of potentialResourcesNT_DataPrep and potentialResourcesYT_DataPrep, which replaced four fixed layers.</li>
 </ul></div>

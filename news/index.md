@@ -24,6 +24,17 @@
   return a sector’s other layers twice when only excluded classes
   repeat, and with `whatNotToCombine = NULL` it combines every repeated
   class instead of none.
+- [`repairGeometries()`](https://for-cast.github.io/anthroDisturbanceUtils/reference/repairGeometries.md)
+  repairs the invalid features of a vector layer one at a time, for the
+  DataPrep and Generator modules.
+  [`terra::makeValid()`](https://rspatial.github.io/terra/reference/is.valid.html)
+  on a whole layer drops a line whose vertices coincide (it becomes a
+  point) but keeps its row of attributes, so the layer has fewer
+  geometries than rows;
+  [`repairGeometries()`](https://for-cast.github.io/anthroDisturbanceUtils/reference/repairGeometries.md)
+  keeps such a feature as given. Its message gives the layer’s total
+  area (or length) before and after the repair, and it warns when the
+  repair changes a feature’s area or length by more than 1%.
 - [`replaceLayers()`](https://for-cast.github.io/anthroDisturbanceUtils/reference/replaceLayers.md)
   replaces layers in a disturbance list, by sector and class. It
   generalizes `replaceList()` of potentialResourcesNT_DataPrep and
